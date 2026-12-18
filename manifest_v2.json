@@ -7,13 +7,14 @@
     "preview": [
       "media/1000012169.png",
       "media/1000012160.png",
-      "media/1000012178.png"
+      "media/1000012178.png",
+      "media/1000012161.webp"
     ],
     "icon": "media/1000012179.png",
     "cover": "media/1000012178.png",
     "author": [
       {
-        "name": "YXIN",
+        "name": "QAQ",
         "bindABAccount": true
       }
     ]
@@ -22,7 +23,8 @@
   "downloads": {
     "xmrw5xring": {
       "version": "1.0.2",
-      "file_name": "downloads/com.yxin.mijia5.release.1.0.2..rpk"
+      "file_name": "downloads/com.yxin.mijia5.release.1.0.2..rpk",
+      "versionCode": 10002
     }
   },
   "ext": {}
